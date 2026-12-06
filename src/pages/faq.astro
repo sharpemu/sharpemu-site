@@ -4,24 +4,24 @@ import PageHeader from '../components/PageHeader.astro';
 import { SITE } from '../config';
 ---
 
-<Base title="FAQ — SharpEmu" description="Frequently asked questions about SharpEmu, the experimental open-source PS5 and PS4 emulator.">
+<Base title="FAQ — SharpEmu" description="Frequently asked questions about SharpEmu, the open-source PS5 emulator with experimental PS4 support.">
   <section class="mx-auto max-w-3xl px-5 pt-12" data-pagefind-body>
     <PageHeader title="Frequently asked questions" />
     <div class="prose prose-slate dark:prose-invert mt-10 max-w-none">
 
     <h2>What is SharpEmu?</h2>
     <p>
-      An experimental PlayStation 5 emulator written from scratch in C#, with PlayStation 4
+      A PlayStation 5 emulator written from scratch in C#, with PlayStation 4
       support now in development, developed purely for research and educational purposes. We enjoy learning about system architecture and reverse
       engineering; there are no commercial goals.
     </p>
 
     <h2>Can it play my games?</h2>
     <p>
-      Not yet. SharpEmu is in early development — the current focus is accuracy and
-      infrastructure, not game-specific fixes. The furthest games reach their first frames of
-      video output; check the <a href="/compatibility">compatibility database</a> for the honest
-      per-game picture, and the exact build each report was made on.
+      Many already do — dozens of games are reported as playable, though results still vary by
+      game, hardware and GPU driver. The focus is accuracy and infrastructure, not game-specific
+      fixes. Check the <a href="/compatibility">compatibility database</a> for the honest per-game
+      picture, and the exact build each report was made on.
     </p>
 
     <h2>Is there a desktop app, or is it command line only?</h2>

@@ -70,29 +70,28 @@ preserves the manual report setting when updating an existing report.
 
 Compatibility issues are intake records; Markdown in `src/content/compat` is
 the published source of truth. Review the submitted build, test date, status,
-ownership confirmation, notes, and evidence. When it is ready, add the
-`compat-approved` label. The `Convert compatibility report` workflow then:
+ownership confirmation, notes, and evidence. When it is ready, a collaborator
+with write access adds the `compat-approved` label. The `Convert compatibility
+report` workflow then:
 
-1. Parses and sanitizes the issue form without evaluating issue content.
-2. Validates the title ID against `src/data/games.json` and `src/data/ps4-games.json`.
-3. Creates a new report or updates the existing regional report for that game.
-4. Runs `npm test` and the full Astro build.
-5. Opens `compat/issue-<number>` as a draft PR with `Closes #<number>`.
+1. Checks that whoever added the label has write access; otherwise it removes
+   the label and stops.
+2. Parses and sanitizes the issue form without evaluating issue content.
+3. Validates the title ID against `src/data/games.json` and `src/data/ps4-games.json`.
+4. Creates a new report or updates the existing regional report for that game.
+5. Runs `npm test` and the full Astro build.
+6. Opens `compat/issue-<number>` as a draft PR with `Closes #<number>`.
 
 The workflow never merges its PR. It can also be run manually from Actions with
 an issue number.
 
-The SharpEmu organization currently prevents the built-in `GITHUB_TOKEN` from
-creating pull requests. To activate conversion, either:
-
-- Have an organization owner enable **Allow GitHub Actions to create and approve
-  pull requests**; or
-- Add a fine-grained token as the `COMPAT_BOT_TOKEN` Actions secret, limited to
-  this repository with read/write access to Pull requests.
-
-The workflow always uses `GITHUB_TOKEN` for checkout, branch pushes, comments,
-and labels. It uses `COMPAT_BOT_TOKEN` only to create the pull request, falling
-back to `GITHUB_TOKEN` when the organization policy allows that operation.
+The workflow uses only the built-in `GITHUB_TOKEN`, so its commits, pull
+requests, comments and labels come from `github-actions[bot]` rather than a
+personal account. This needs **Allow GitHub Actions to create and approve pull
+requests** enabled in both the organization and the repository Actions
+settings. GitHub does not start other workflows for pull requests opened with
+`GITHUB_TOKEN`, so CI does not run on these PRs; the PR body links the
+conversion run where `npm test` and the build passed.
 
 ## Downloads page
 

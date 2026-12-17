@@ -80,7 +80,7 @@ report` workflow then:
 3. Validates the title ID against `src/data/games.json` and `src/data/ps4-games.json`.
 4. Creates a new report or updates the existing regional report for that game.
 5. Runs `npm test` and the full Astro build.
-6. Opens `compat/issue-<number>` as a draft PR with `Closes #<number>`.
+6. Opens `compat/issue-<number>` as a PR ready for review with `Closes #<number>`.
 
 The workflow never merges its PR. It can also be run manually from Actions with
 an issue number.

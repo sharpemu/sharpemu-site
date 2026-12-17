@@ -149,7 +149,6 @@ jobs:
               --repo "$GITHUB_REPOSITORY" \
               --base main \
               --head "$BRANCH" \
-              --draft \
               --title "compat: import report #$ISSUE_NUMBER" \
               --body "$pr_body"
           )"

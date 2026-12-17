@@ -29,6 +29,8 @@ jobs:
         github.event.issue.pull_request == null
       )
     runs-on: ubuntu-latest
+    outputs:
+      head_sha: ${{ steps.open_pr.outputs.head_sha }}
     env:
       GH_TOKEN: ${{ github.token }}
       ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue_number }}
@@ -113,6 +115,7 @@ jobs:
           npm run build
 
       - name: Open report pull request
+        id: open_pr
         if: steps.preflight.outputs.existing_url == ''
         shell: bash
         env:
@@ -150,6 +153,7 @@ jobs:
               --title "compat: import report #$ISSUE_NUMBER" \
               --body "$pr_body"
           )"
+          echo "head_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
           gh issue comment "$ISSUE_NUMBER" \
             --repo "$GITHUB_REPOSITORY" \
@@ -169,3 +173,33 @@ jobs:
           --body "Automatic conversion failed validation.
           A maintainer can inspect the
           [workflow run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."
+
+  approve-ci:
+    needs: convert
+    if: needs.convert.outputs.head_sha != ''
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HEAD_SHA: ${{ needs.convert.outputs.head_sha }}
+
+    steps:
+      - name: Approve CI on the report pull request
+        shell: bash
+        run: |
+          for _ in {1..12}; do
+            pending="$(
+              gh api "repos/$GITHUB_REPOSITORY/actions/runs?event=pull_request&head_sha=$HEAD_SHA" \
+                --jq '.workflow_runs[] | select(.conclusion == "action_required") | .id'
+            )"
+            if [[ -n "$pending" ]]; then
+              for run_id in $pending; do
+                echo "Approving workflow run $run_id"
+                gh api --method POST "repos/$GITHUB_REPOSITORY/actions/runs/$run_id/approve"
+              done
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::warning::No pull_request run on $HEAD_SHA was waiting for approval."

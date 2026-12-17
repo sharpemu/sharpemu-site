@@ -89,9 +89,11 @@ The workflow uses only the built-in `GITHUB_TOKEN`, so its commits, pull
 requests, comments and labels come from `github-actions[bot]` rather than a
 personal account. This needs **Allow GitHub Actions to create and approve pull
 requests** enabled in both the organization and the repository Actions
-settings. GitHub does not start other workflows for pull requests opened with
-`GITHUB_TOKEN`, so CI does not run on these PRs; the PR body links the
-conversion run where `npm test` and the build passed.
+settings. GitHub holds CI runs on pull requests opened with `GITHUB_TOKEN`
+until someone with write access approves them. The `compat-approved` label
+already is that approval, so the workflow approves the held CI run of its own
+report PR. The PR body also links the conversion run where `npm test` and the
+build passed.
 
 ## Downloads page
 

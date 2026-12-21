@@ -87776,7 +87776,7 @@
    "CUSA26501"
   ],
   "name": "Barton Lynch Pro Surfing",
-  "region": null,
+  "region": "EP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202311/1409/13601cdb83d9a41b86b3a9a8dcec727a3ddc94a7a5ac8a94.jpg",
   "publisher": "BUNGARRA SOFTWARE PTY LTD",
   "releaseDate": "2023-11-17T00:00:00Z",
@@ -156377,6 +156377,22 @@
   "enriched": true
  },
  {
+  "conceptId": 10005338,
+  "titleId": "CUSA34449",
+  "allTitleIds": [
+   "CUSA34449"
+  ],
+  "name": "CARX DRIFT RACING ONLINE 2",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2713/df2b548d917f19e9e49e64c06661ba0ab4a1ac03ffde5c4e.jpg",
+  "publisher": "CARX",
+  "releaseDate": "2027-05-27T22:45:00Z",
+  "genres": [
+   "Driving/Racing"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10005380,
   "titleId": "CUSA34455",
   "allTitleIds": [
@@ -180094,6 +180110,28 @@
   "releaseDate": "2025-04-10T00:00:00Z",
   "genres": [
    "2D Fighting"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10007619,
+  "titleId": "CUSA41704",
+  "allTitleIds": [
+   "CUSA41704",
+   "CUSA41707",
+   "CUSA41708",
+   "CUSA41709"
+  ],
+  "name": "Toxic Crusaders",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1622/2d2ab8f0729f9acf978f06466266e08110411c5f41eedb6a.png",
+  "publisher": "SCREENWAVE MEDIA",
+  "releaseDate": "2027-03-31T23:00:00Z",
+  "genres": [
+   "Arcade",
+   "Action",
+   "Beat 'Em Up",
+   "Beat 'Em Up"
   ],
   "enriched": true
  },
@@ -210523,6 +210561,26 @@
   "enriched": true
  },
  {
+  "conceptId": 10010792,
+  "titleId": "CUSA48466",
+  "allTitleIds": [
+   "CUSA48466",
+   "CUSA48467",
+   "CUSA60415",
+   "CUSA60416"
+  ],
+  "name": "Heisting",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1511/9c97e88bdfe8c60032b7b8b2cf3c24f38c6eb18ba8e094a0.jpg",
+  "publisher": "QUBICGAMES S.A.",
+  "releaseDate": "2027-01-12T00:00:00Z",
+  "genres": [
+   "Casual",
+   "Action"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10010796,
   "titleId": "CUSA48468",
   "allTitleIds": [
@@ -215747,7 +215805,7 @@
    "CUSA49349"
   ],
   "name": "BOKURA",
-  "region": null,
+  "region": "HP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202412/0311/4c349a9398e9c0f556fa153ef310ad8d200708d6f3e7d07e.png",
   "publisher": "KODANSHA LTD.",
   "releaseDate": "2026-12-31T00:00:00Z",
@@ -256314,6 +256372,22 @@
   "noStore": true
  },
  {
+  "conceptId": 10015971,
+  "titleId": "CUSA55647",
+  "allTitleIds": [
+   "CUSA55647"
+  ],
+  "name": "Ratchet & Clank™",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/afa88466937eda24ba906bfa692400e24ed77e46b280420c.jpg",
+  "publisher": "Sony Interactive Entertainment",
+  "genres": [
+   "Adventure",
+   "Platformer"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10015218,
   "titleId": "CUSA55651",
   "allTitleIds": [
@@ -264652,6 +264726,28 @@
   "noStore": true
  },
  {
+  "conceptId": 10016992,
+  "titleId": "CUSA56815",
+  "allTitleIds": [
+   "CUSA56815",
+   "CUSA56816"
+  ],
+  "name": "PitterPot Cursed Thicket",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1419/aa75ac9040c34994df5c08a180ca8ecba2d5e9532900e7c2.png",
+  "publisher": "TreeFall Studios L.L.C.",
+  "releaseDate": "2027-12-31T00:00:00Z",
+  "genres": [
+   "Family",
+   "Arcade",
+   "Adventure",
+   "Platformer",
+   "Platformer",
+   "Platformer"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10016982,
   "titleId": "CUSA56820",
   "allTitleIds": [
@@ -272582,7 +272678,7 @@
    "CUSA59757"
   ],
   "name": "Mega Man: Dual Override",
-  "region": null,
+  "region": "UP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/b662f52550bebed982511d9727371743f333ef2239e52474.png",
   "publisher": "CE EUROPE LIMITED",
   "releaseDate": "2027-12-31T00:00:00Z",
@@ -282478,6 +282574,23 @@
   "enriched": true
  },
  {
+  "conceptId": 10019756,
+  "titleId": "CUSA59478",
+  "allTitleIds": [
+   "CUSA59478"
+  ],
+  "name": "Arcade Archives 2 RIDGE RACER 2",
+  "region": "JP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/e9b4c32eaacee2e336440918863b801e7e452e20c9a2c008.jpg",
+  "publisher": "HAMSTER CORPORATION",
+  "releaseDate": "2026-12-17T00:00:00Z",
+  "genres": [
+   "Driving/Racing",
+   "Vehicular Combat"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10019762,
   "titleId": "CUSA59480",
   "allTitleIds": [
@@ -284382,7 +284495,7 @@
    "CUSA59818"
   ],
   "name": "Lucky Luke: The Lonesome Cowboy Collection",
-  "region": null,
+  "region": "UP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1313/d0b061f453236267037cfa47bbaf9e66ea656b8a18c6fa57.png",
   "publisher": "Atari Inc.",
   "genres": [
@@ -284682,7 +284795,7 @@
    "CUSA59888"
   ],
   "name": "Merge Match March",
-  "region": null,
+  "region": "UP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/856a746c04c94bdbbdc5dfcc9dbcabac978aecb445909dd8.png",
   "publisher": "eastasiasoft",
   "releaseDate": "2026-12-23T00:00:00Z",
@@ -284926,6 +285039,22 @@
   "enriched": true
  },
  {
+  "conceptId": 10020533,
+  "titleId": "CUSA59925",
+  "allTitleIds": [
+   "CUSA59925"
+  ],
+  "name": "Dexter Stardust : Adventures in Outer Space",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1510/7482cc7252ea9cb012d0745652249b94340d3a00fd0d9afe.png",
+  "publisher": "Juan Peralta Donate trading as Flynn's Arcade",
+  "releaseDate": "2027-01-22T00:00:00Z",
+  "genres": [
+   "Graphic Adventure"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10020539,
   "titleId": "CUSA59926",
   "allTitleIds": [
@@ -284985,7 +285114,7 @@
    "CUSA59932"
   ],
   "name": "Sanitarium Enhanced",
-  "region": null,
+  "region": "EP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0402/7603e97f24d298fc92b5767cab97d589586a90ebe7bcc19f.png",
   "publisher": "Ziggurat Interactive, Inc.",
   "genres": [
@@ -286189,7 +286318,7 @@
    "CUSA60121"
   ],
   "name": "Legend of Hand",
-  "region": null,
+  "region": "EP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0603/6237fd6da4277e48c9d4974acfcc11688b9a5cce0d823cfe.png",
   "publisher": "Ratalaika Games SL",
   "releaseDate": "2026-12-18T00:00:00Z",
@@ -286366,7 +286495,7 @@
    "CUSA60151"
   ],
   "name": "The Preservation District",
-  "region": null,
+  "region": "JB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1004/dfda7c3cdeedbc21892d1ec6c2a48a6389214f98962232bb.png",
   "publisher": "Orca Games Pty Ltd",
   "releaseDate": "2026-12-18T00:00:00Z",
@@ -286466,6 +286595,24 @@
    "Platformer",
    "Platformer",
    "Platformer"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021102,
+  "titleId": "CUSA60158",
+  "allTitleIds": [
+   "CUSA60158"
+  ],
+  "name": "Find My Frogs: Branches",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2711/ba33ab728b080db2624b5b172288f6a102a22c18476e1edb.png",
+  "publisher": "SILESIA GAMES SP. Z O.O.",
+  "releaseDate": "2027-01-21T00:00:00Z",
+  "genres": [
+   "Puzzle",
+   "Family",
+   "Casual"
   ],
   "enriched": true
  },
@@ -286709,6 +286856,23 @@
   "enriched": true
  },
  {
+  "conceptId": 10021190,
+  "titleId": "CUSA60191",
+  "allTitleIds": [
+   "CUSA60191"
+  ],
+  "name": "Blades For Hire",
+  "region": "EB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/2017/c9024a12625a9a2c1ce061b116a02b3e7c6c1c6cd7d8cb86.png",
+  "publisher": "Valkyrie Initiative LLP",
+  "releaseDate": "2027-02-17T17:00:00Z",
+  "genres": [
+   "Fantasy",
+   "Strategy Role Playing Game"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021178,
   "titleId": "CUSA60192",
   "allTitleIds": [
@@ -286787,7 +286951,7 @@
    "CUSA60553"
   ],
   "name": "You're Nuts!",
-  "region": null,
+  "region": "EP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2711/9cb65710e38900a65aa40d45595c2f4e40a7681ed40a8f11.png",
   "publisher": "EP Games",
   "releaseDate": "2026-12-31T00:00:00Z",
@@ -287116,6 +287280,42 @@
   "enriched": true
  },
  {
+  "conceptId": 10021281,
+  "titleId": "CUSA60251",
+  "allTitleIds": [
+   "CUSA60251",
+   "CUSA60252",
+   "CUSA60253",
+   "CUSA60254"
+  ],
+  "name": "Two-String Kite",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1817/0c91e20d323c60ec003cf78404e8befd01d664214681c759.png",
+  "publisher": "Game Achievements Ltd",
+  "genres": [
+   "Casual"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021282,
+  "titleId": "CUSA60255",
+  "allTitleIds": [
+   "CUSA60255",
+   "CUSA60256",
+   "CUSA60257",
+   "CUSA60258"
+  ],
+  "name": "Paper Plane Post",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1817/f2598b6549e754b8e77ecee54470cc3dad77e377225300fa.png",
+  "publisher": "Game Achievements Ltd",
+  "genres": [
+   "Casual"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021283,
   "titleId": "CUSA60259",
   "allTitleIds": [
@@ -287153,13 +287353,13 @@
  },
  {
   "conceptId": 10021286,
-  "titleId": "CUSA60267",
+  "titleId": "CUSA60268",
   "allTitleIds": [
    "CUSA60267",
    "CUSA60268"
   ],
   "name": "Croc's World Construction Kit 3",
-  "region": null,
+  "region": "UP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/90f2a1848bb4debf2fae165a5ba2ea21752da58387f5bd04.png",
   "publisher": "Sprakelsoft GmbH",
   "releaseDate": "2026-12-21T00:00:00Z",
@@ -287197,7 +287397,7 @@
    "CUSA60270"
   ],
   "name": "Rock, Paper, Rumble",
-  "region": null,
+  "region": "HP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1822/f13e3af3a550a7fd1f4734a01bc4c25ff151683d5af318ab.png",
   "publisher": "A-Z COMPUTERS",
   "releaseDate": "2026-12-15T00:00:00Z",
@@ -287403,6 +287603,22 @@
   "enriched": true
  },
  {
+  "conceptId": 10021285,
+  "titleId": "CUSA60312",
+  "allTitleIds": [
+   "CUSA60312"
+  ],
+  "name": "The Last Cat in the Universe",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1515/53639073b0f4550e405d7b69329bee304ad3f8db8b717117.png",
+  "publisher": "Juan Peralta Donate trading as Flynn's Arcade",
+  "releaseDate": "2027-02-12T00:00:00Z",
+  "genres": [
+   "Text Adventure"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10020094,
   "titleId": "CUSA60313",
   "allTitleIds": [
@@ -287546,7 +287762,7 @@
    "CUSA60329"
   ],
   "name": "Rage Swarm",
-  "region": null,
+  "region": "UP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0209/df99c6ebcbfa54e0a35ceab3c69f16e4ac2a44800dcb7ccb.jpg",
   "publisher": "QUBICGAMES SP. Z O.O.",
   "releaseDate": "2026-12-18T00:00:00Z",
@@ -287565,7 +287781,7 @@
    "CUSA60330"
   ],
   "name": "Treetop Trials",
-  "region": null,
+  "region": "JB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0721/3ff840102b28fd7c66d76fb0fe6cb59f389100f183b24519.png",
   "publisher": "FaGames Studio",
   "genres": [
@@ -287980,13 +288196,30 @@
   "enriched": true
  },
  {
+  "conceptId": 10021525,
+  "titleId": "CUSA60391",
+  "allTitleIds": [
+   "CUSA60391"
+  ],
+  "name": "Legend of Gladiator",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1713/945f5432544df6420c241fb470a99c4bf4d2f584dbcbef45.jpg",
+  "publisher": "QUBICGAMES S.A.",
+  "releaseDate": "2027-01-15T00:00:00Z",
+  "genres": [
+   "Casual",
+   "Action"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021530,
   "titleId": "CUSA60393",
   "allTitleIds": [
    "CUSA60393"
   ],
   "name": "Danchi Days",
-  "region": null,
+  "region": "UP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1207/74fa1f0f390fe262d35cc2ae815238ce0199c271040094d5.jpg",
   "publisher": "ANALGESIC PRODUCTIONS LLC",
   "genres": [
@@ -288076,7 +288309,7 @@
    "CUSA60403"
   ],
   "name": "Verho - Curse of Faces",
-  "region": null,
+  "region": "EB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0216/a737afc75f0412ce79f29fff606c50a264b371473b4b5fbf.jpg",
   "publisher": "CobraTekku Games",
   "releaseDate": "2026-07-29T23:00:00Z",
@@ -288110,6 +288343,22 @@
   "enriched": true
  },
  {
+  "conceptId": 10021557,
+  "titleId": "CUSA60405",
+  "allTitleIds": [
+   "CUSA60405"
+  ],
+  "name": "More Water!",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1617/b54520cb342f50f3dd7b1718817d59ab4b016b26f04057f8.jpg",
+  "publisher": "Revulo Games sp. z o. o.",
+  "releaseDate": "2026-12-25T00:00:00Z",
+  "genres": [
+   "Party"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10009972,
   "titleId": "CUSA60406",
   "allTitleIds": [
@@ -288122,6 +288371,25 @@
   "genres": [
    "Graphic Adventure",
    "Mystery"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021566,
+  "titleId": "CUSA60408",
+  "allTitleIds": [
+   "CUSA60408"
+  ],
+  "name": "Grimzone",
+  "region": "HB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1615/0b591f93bac2e46684aa6031f2304898cee745f0e860070a.jpg",
+  "publisher": "Q&A Sp. z o.o.",
+  "releaseDate": "2026-12-25T10:00:00Z",
+  "genres": [
+   "Action",
+   "First Person Shooter",
+   "Graphic Adventure",
+   "Tactical"
   ],
   "enriched": true
  },
@@ -288143,7 +288411,7 @@
    "CUSA60418"
   ],
   "name": "Comunidad de Zombis",
-  "region": null,
+  "region": "UB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1616/4ada25351c684a9c46bbf87e2f05bd4e0a96d302e8d444c2.png",
   "publisher": "Pigeon Games S.L.",
   "releaseDate": "2026-12-02T00:00:00Z",
@@ -288160,7 +288428,7 @@
    "CUSA60419"
   ],
   "name": "Mille-Feuille Stolen Harvest",
-  "region": null,
+  "region": "HB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0521/818bd8e12bb3c6de18cf4fa7c2618a72db491e665616af84.png",
   "publisher": "Leonardo Prado Cosenza trading as Synnergy Circle Games",
   "genres": [
@@ -288192,7 +288460,7 @@
    "CUSA60425"
   ],
   "name": "NOT OUR KIDS",
-  "region": null,
+  "region": "UB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1321/8cd2504188123904759596c828ca0d88c2854e86fdef3320.jpg",
   "publisher": "Pigeon Games S.L.",
   "genres": [
@@ -288314,7 +288582,7 @@
    "CUSA60444"
   ],
   "name": "Spellthief Erinn",
-  "region": null,
+  "region": "HB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0816/4a64d033929362516dfa23b52210f2aefefd2821ac464f05.png",
   "publisher": "Leonardo Prado Cosenza trading as Synnergy Circle Games",
   "genres": [
@@ -288485,7 +288753,7 @@
    "CUSA60461"
   ],
   "name": "Shapes to Hell",
-  "region": null,
+  "region": "HB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2021/f8921e89f95fc15ee34b8d2f2e642bd9e87851df126fd582.png",
   "publisher": "SOUZA E COSTA DESENVOLVIMENTO DE SISTEMAS LTDA",
   "genres": [
@@ -288538,6 +288806,22 @@
   "publisher": "FaGames Studio",
   "genres": [
    "Puzzle"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021731,
+  "titleId": "CUSA60468",
+  "allTitleIds": [
+   "CUSA60468"
+  ],
+  "name": "Crop Cousins: Giant Harvest",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2408/75358aa6dc719c28d88e939e94d77da0004ed8fa878328c3.png",
+  "publisher": "Pigeon Games S.L.",
+  "genres": [
+   "Simulation",
+   "Physics Game"
   ],
   "enriched": true
  },
@@ -288647,7 +288931,7 @@
    "CUSA60479"
   ],
   "name": "Dead Cute Closing Time: Zombies After Hours",
-  "region": null,
+  "region": "HP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0702/e9ae04929f2a94d0d61ea3ca3baa710c515e30c72e579bce.png",
   "publisher": "A-Z COMPUTERS",
   "releaseDate": "2026-12-17T00:00:00Z",
@@ -288689,18 +288973,52 @@
   "enriched": true
  },
  {
+  "conceptId": 10021762,
+  "titleId": "CUSA60488",
+  "allTitleIds": [
+   "CUSA60488"
+  ],
+  "name": "Queue Crew: A Co-op Theme Park Game",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1320/af21377f99cc7a567f358439ccf1e28cf7d579ecb55dcdc2.png",
+  "publisher": "Pigeon Games S.L.",
+  "releaseDate": "2026-12-22T00:00:00Z",
+  "genres": [
+   "Simulation",
+   "Development"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021771,
   "titleId": "CUSA60490",
   "allTitleIds": [
    "CUSA60490"
   ],
   "name": "Super Trix's Adventures: Heart of the Forest",
-  "region": null,
+  "region": "UB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2420/70e7215397202f8d08f98ea3943f7e477c3159bc74fd43ae.png",
   "publisher": "Kanuni games oyun YAZILIM VE Pazarlama Ticaret limited Sirketi",
   "genres": [
    "Action",
    "Platformer"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021772,
+  "titleId": "CUSA60493",
+  "allTitleIds": [
+   "CUSA60493"
+  ],
+  "name": "Minimal Chroma Enigma",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/2100/bfe97615e5279c51804515ac4871dfd01ffb5eafabdc1c43.png",
+  "publisher": "Orca Games Pty Ltd",
+  "releaseDate": "2026-12-30T00:00:00Z",
+  "genres": [
+   "Arcade",
+   "Flight Combat"
   ],
   "enriched": true
  },
@@ -288736,6 +289054,17 @@
    "Adventure"
   ],
   "enriched": true
+ },
+ {
+  "conceptId": 10021791,
+  "titleId": "CUSA60500",
+  "allTitleIds": [
+   "CUSA60500"
+  ],
+  "name": "Legolast Tiny Builder",
+  "region": "JP",
+  "enriched": true,
+  "noStore": true
  },
  {
   "conceptId": 10021795,
@@ -288904,7 +289233,7 @@
    "CUSA60522"
   ],
   "name": "Brawlmancer",
-  "region": null,
+  "region": "HB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3012/aad780d279264fc8e2289e30e778d58586afb6a4f499c791.png",
   "publisher": "WENDELL JANIO ANDRADE BEZERRA DESENVOLVIMENTO DE SOFTWARE LTDA",
   "releaseDate": "2026-12-18T00:00:00Z",
@@ -289081,7 +289410,7 @@
    "CUSA60551"
   ],
   "name": "Seven Chambers: Zodiac Mystery",
-  "region": null,
+  "region": "UB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2910/f541a721c4e2ac643da8053bfe6c705f534770aeba48984a.jpg",
   "publisher": "FORTUNE COOKIE d.o.o.",
   "genres": [
@@ -289097,7 +289426,7 @@
    "CUSA60554"
   ],
   "name": "Tibor: Tale of a Kind Vampire",
-  "region": null,
+  "region": "UB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1811/478e8d2f8ec1a9fa0931ba7a198c250df041d694764f591e.jpg",
   "publisher": "FORTUNE COOKIE d.o.o.",
   "releaseDate": "2025-10-17T17:00:00Z",
@@ -289121,6 +289450,22 @@
   "publisher": "Kanuni games oyun YAZILIM VE Pazarlama Ticaret limited Sirketi",
   "genres": [
    "Puzzle"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021917,
+  "titleId": "CUSA60558",
+  "allTitleIds": [
+   "CUSA60558"
+  ],
+  "name": "Good Home Only: A Pet Adoption Inspection Game",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0413/0328fcfc91f06ba163dec37f433a6dd9a40c0b842afcb7f5.png",
+  "publisher": "Pigeon Games S.L.",
+  "genres": [
+   "Simulation",
+   "Mystery"
   ],
   "enriched": true
  },
@@ -289150,6 +289495,38 @@
   "region": "UP",
   "enriched": true,
   "noStore": true
+ },
+ {
+  "conceptId": 10021947,
+  "titleId": "CUSA60562",
+  "allTitleIds": [
+   "CUSA60562"
+  ],
+  "name": "Stones Keeper: Director's Cut",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0612/c358680b6c3d67af94346bf4981b4505c8955209b303a6f8.png",
+  "publisher": "Valkyrie Initiative LLP",
+  "genres": [
+   "Strategy Role Playing Game",
+   "Turn Based Strategy"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021948,
+  "titleId": "CUSA60563",
+  "allTitleIds": [
+   "CUSA60563"
+  ],
+  "name": "Stones Keeper II: Chaos Lord",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0614/540eedcdbee98e483f4a923a12852fd3dc34d7b4141a8d8d.png",
+  "publisher": "Valkyrie Initiative LLP",
+  "genres": [
+   "Strategy Role Playing Game",
+   "Turn Based Strategy"
+  ],
+  "enriched": true
  },
  {
   "conceptId": 10021840,
@@ -289328,6 +289705,161 @@
   "genres": [
    "Puzzle",
    "Physics Game"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10022043,
+  "titleId": "CUSA60597",
+  "allTitleIds": [
+   "CUSA60597"
+  ],
+  "name": "Unclaimed 03:13",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1408/469b68fda5118c3cdc72dc561bf131caccbca508d4f25b91.png",
+  "publisher": "Kanuni games oyun YAZILIM VE Pazarlama Ticaret limited Sirketi",
+  "genres": [
+   "Action",
+   "Hack and Slash"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10022052,
+  "titleId": "CUSA60599",
+  "allTitleIds": [
+   "CUSA60599"
+  ],
+  "name": "Tidy Up the Little Boat",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1414/48a0eb7fb771617743d255fa01611ee25f14c28eb637e937.png",
+  "publisher": "Dinomore Games Yazilim Oyun Teknolojileri Limited Sirketi",
+  "releaseDate": "2030-12-31T00:00:00Z",
+  "genres": [
+   "Family",
+   "Casual",
+   "Brain Training",
+   "Children's",
+   "Platformer",
+   "Maze"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10022069,
+  "titleId": "CUSA60600",
+  "allTitleIds": [
+   "CUSA60600"
+  ],
+  "name": "3 Card Poker",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1523/7cff99ea43de9be9be51c2891bced3d152650721df40c72e.jpg",
+  "publisher": "Benoit Varasse trading as Pix Arts",
+  "releaseDate": "2026-12-24T00:00:00Z",
+  "genres": [
+   "Party",
+   "Card Game"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10022093,
+  "titleId": "CUSA60608",
+  "allTitleIds": [
+   "CUSA60608"
+  ],
+  "name": "Inkshard Siege",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1609/9d63c72daea7c0f2b1a6f32900a20356abd7f1336e3556ca.png",
+  "publisher": "Kanuni games oyun YAZILIM VE Pazarlama Ticaret limited Sirketi",
+  "genres": [
+   "Strategy",
+   "Tactical"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10015249,
+  "titleId": "CUSA60610",
+  "allTitleIds": [
+   "CUSA60610"
+  ],
+  "name": "Hubert",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0312/dc88d6358c4104518f488bdc47772923858fdd209b9451f7.png",
+  "publisher": "Brocap Studio s.r.o.",
+  "releaseDate": "2026-12-15T00:00:00Z",
+  "genres": [
+   "Adventure",
+   "Art Experimental"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10022113,
+  "titleId": "CUSA60612",
+  "allTitleIds": [
+   "CUSA60612"
+  ],
+  "name": "Zod Eats the Universe",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1902/5f32dbb22b9725704037ae6ae3cc7903c87abfa284939a4f.png",
+  "publisher": "Patriots Division Inc.",
+  "releaseDate": "2027-02-01T10:00:00Z",
+  "genres": [
+   "Strategy",
+   "Tactical"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10022123,
+  "titleId": "CUSA60623",
+  "allTitleIds": [
+   "CUSA60623"
+  ],
+  "name": "Doki Monsters: Quest",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1815/2515e03aa3e25c3a166177e97f8e1cb844a417fbd1ab0eba.png",
+  "publisher": "Untold Tales S.A.",
+  "genres": [
+   "Role Playing Games",
+   "Turn Based Strategy"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10022119,
+  "titleId": "CUSA60625",
+  "allTitleIds": [
+   "CUSA60625"
+  ],
+  "name": "BACKROOMS: ESCAPE OR DIE",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1805/1f26b690e0accc7bbd4c210e74bc4f16ecf5175701b7bfa9.png",
+  "publisher": "FaGames Studio",
+  "releaseDate": "2027-12-31T00:00:00Z",
+  "genres": [
+   "Horror",
+   "Adventure",
+   "Mystery",
+   "Mystery"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10022131,
+  "titleId": "CUSA60626",
+  "allTitleIds": [
+   "CUSA60626"
+  ],
+  "name": "Formula Racing 2027",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1911/dce9d79ec7a30bc189c04885acebdd1751c7d8bd83ba9c6b.png",
+  "publisher": "FaGames Studio",
+  "releaseDate": "2027-12-31T00:00:00Z",
+  "genres": [
+   "Driving/Racing"
   ],
   "enriched": true
  }

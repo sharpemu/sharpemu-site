@@ -66518,7 +66518,8 @@
   "conceptId": 10009235,
   "titleId": "PPSA18594",
   "allTitleIds": [
-   "PPSA18594"
+   "PPSA18594",
+   "PPSA18595"
   ],
   "name": "Boxing Underdog",
   "region": "UP",
@@ -81055,7 +81056,8 @@
   "titleId": "PPSA22207",
   "allTitleIds": [
    "PPSA22207",
-   "PPSA23712"
+   "PPSA23712",
+   "PPSA40490"
   ],
   "name": "INAZUMA ELEVEN: Victory Road",
   "region": "JP",
@@ -88201,6 +88203,23 @@
   "enriched": true
  },
  {
+  "conceptId": 10011351,
+  "titleId": "PPSA23737",
+  "allTitleIds": [
+   "PPSA23737"
+  ],
+  "name": "BOKURA",
+  "region": "HP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202412/0311/4c349a9398e9c0f556fa153ef310ad8d200708d6f3e7d07e.png",
+  "publisher": "KODANSHA LTD.",
+  "releaseDate": "2026-12-31T00:00:00Z",
+  "genres": [
+   "Puzzle",
+   "Adventure"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10011357,
   "titleId": "PPSA23741",
   "allTitleIds": [
@@ -89391,8 +89410,9 @@
  },
  {
   "conceptId": 10011467,
-  "titleId": "PPSA23948",
+  "titleId": "PPSA23947",
   "allTitleIds": [
+   "PPSA23947",
    "PPSA23948"
   ],
   "name": "Offroad Masters: Motocross Races",
@@ -105005,7 +105025,8 @@
    "PPSA27020",
    "PPSA27021",
    "PPSA27023",
-   "PPSA27024"
+   "PPSA27024",
+   "PPSA40728"
   ],
   "name": "ACE COMBAT 8: WINGS OF THEVE",
   "region": "UP",
@@ -130226,6 +130247,22 @@
   "noStore": true
  },
  {
+  "conceptId": 10015971,
+  "titleId": "PPSA31556",
+  "allTitleIds": [
+   "PPSA31556"
+  ],
+  "name": "Ratchet & Clank™",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/afa88466937eda24ba906bfa692400e24ed77e46b280420c.jpg",
+  "publisher": "Sony Interactive Entertainment",
+  "genres": [
+   "Adventure",
+   "Platformer"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10015975,
   "titleId": "PPSA31559",
   "allTitleIds": [
@@ -132138,6 +132175,23 @@
    "Adventure",
    "Platformer",
    "Platformer"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10015249,
+  "titleId": "PPSA31925",
+  "allTitleIds": [
+   "PPSA31925"
+  ],
+  "name": "Hubert",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0312/dc88d6358c4104518f488bdc47772923858fdd209b9451f7.png",
+  "publisher": "Brocap Studio s.r.o.",
+  "releaseDate": "2026-12-15T00:00:00Z",
+  "genres": [
+   "Adventure",
+   "Art Experimental"
   ],
   "enriched": true
  },
@@ -136733,7 +136787,8 @@
   "conceptId": 10016706,
   "titleId": "PPSA32853",
   "allTitleIds": [
-   "PPSA32853"
+   "PPSA32853",
+   "PPSA40380"
   ],
   "name": "BROK: The Brawl Bar",
   "region": "EP",
@@ -141065,6 +141120,27 @@
   "enriched": true
  },
  {
+  "conceptId": 10017175,
+  "titleId": "PPSA33750",
+  "allTitleIds": [
+   "PPSA33750"
+  ],
+  "name": "MyRummy® 2",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0311/7f4235255388d97a7afb5df51762d646246d1f3f03f41ca9.png",
+  "publisher": "Markt+Technik Verlag GmbH",
+  "releaseDate": "2026-12-18T00:00:00Z",
+  "genres": [
+   "Casual",
+   "Family",
+   "Casual",
+   "Children's",
+   "Board Game",
+   "Board Game"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10017177,
   "titleId": "PPSA33751",
   "allTitleIds": [
@@ -143557,6 +143633,23 @@
   "genres": [
    "Action",
    "Stealth"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10017481,
+  "titleId": "PPSA34216",
+  "allTitleIds": [
+   "PPSA34216"
+  ],
+  "name": "Dome Keeper",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2114/9f00bb902204389e102c1f32947e90deab392f769788d60b.jpg",
+  "publisher": "Raw Fury AB",
+  "releaseDate": "2026-12-14T14:00:00Z",
+  "genres": [
+   "Action",
+   "Combat"
   ],
   "enriched": true
  },
@@ -147792,7 +147885,8 @@
   "conceptId": 10017939,
   "titleId": "PPSA34972",
   "allTitleIds": [
-   "PPSA34972"
+   "PPSA34972",
+   "PPSA41114"
   ],
   "name": "STRANGER THAN HEAVEN",
   "region": "JP",
@@ -147853,6 +147947,22 @@
   "publisher": "E-Home Entertainment Development Company LTD",
   "genres": [
    "Action",
+   "2D Fighting"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10015851,
+  "titleId": "PPSA34984",
+  "allTitleIds": [
+   "PPSA34984"
+  ],
+  "name": "Iron Saga VS",
+  "region": "EB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1605/05769b20a0257ce21b416c80a4e548a347fe2561f77f8bfe.png",
+  "publisher": "Hangzhou Yuzun Information Technology Co., Ltd.",
+  "releaseDate": "2026-12-18T06:00:00Z",
+  "genres": [
    "2D Fighting"
   ],
   "enriched": true
@@ -148506,6 +148616,23 @@
   "releaseDate": "2026-03-27T00:00:00Z",
   "genres": [
    "Arcade",
+   "Beat 'Em Up"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10017963,
+  "titleId": "PPSA35102",
+  "allTitleIds": [
+   "PPSA35102"
+  ],
+  "name": "Mega Man: Dual Override",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/b662f52550bebed982511d9727371743f333ef2239e52474.png",
+  "publisher": "CE EUROPE LIMITED",
+  "releaseDate": "2027-04-22T23:00:00Z",
+  "genres": [
+   "Action",
    "Beat 'Em Up"
   ],
   "enriched": true
@@ -151283,6 +151410,25 @@
   "genres": [
    "Adventure",
    "Fantasy"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10018335,
+  "titleId": "PPSA35623",
+  "allTitleIds": [
+   "PPSA35623"
+  ],
+  "name": "Dimensionals",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1712/9dc7d1e44cf77e10db29b7d76ccf9c3b2e424af78bb8fe9e.png",
+  "publisher": "Hidden Trap",
+  "releaseDate": "2026-12-18T19:00:00Z",
+  "genres": [
+   "Adventure",
+   "Fantasy",
+   "Tactical",
+   "Strategy Role Playing Game"
   ],
   "enriched": true
  },
@@ -156028,6 +156174,24 @@
   "enriched": true
  },
  {
+  "conceptId": 10018910,
+  "titleId": "PPSA36593",
+  "allTitleIds": [
+   "PPSA36593"
+  ],
+  "name": "Creature Kitchen",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0207/b7755a1f9927627e49d4e0a31dcdc3da7fa2d7363015d266.png",
+  "publisher": "The Rat Zone LLC",
+  "releaseDate": "2026-12-21T18:00:00Z",
+  "genres": [
+   "Simulation",
+   "Puzzle",
+   "Casual"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10018905,
   "titleId": "PPSA36594",
   "allTitleIds": [
@@ -156619,7 +156783,8 @@
   "conceptId": 10017754,
   "titleId": "PPSA36747",
   "allTitleIds": [
-   "PPSA36747"
+   "PPSA36747",
+   "PPSA39964"
   ],
   "name": "MR.ELEVATOR",
   "region": "UB",
@@ -157317,6 +157482,22 @@
   "enriched": true
  },
  {
+  "conceptId": 10019063,
+  "titleId": "PPSA36893",
+  "allTitleIds": [
+   "PPSA36893"
+  ],
+  "name": "Chess Pills",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0600/9a294497b3b1e40b0718d6bb31220a17ae71d24ee64843ca.png",
+  "publisher": "Cavylabs, LLC",
+  "genres": [
+   "Puzzle",
+   "Board Game"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10019065,
   "titleId": "PPSA36899",
   "allTitleIds": [
@@ -157456,7 +157637,9 @@
   "titleId": "PPSA36918",
   "allTitleIds": [
    "PPSA36918",
-   "PPSA36919"
+   "PPSA36919",
+   "PPSA37542",
+   "PPSA37543"
   ],
   "name": "Beholgar 2",
   "region": "UP",
@@ -157647,6 +157830,24 @@
   "region": "EP",
   "enriched": true,
   "noStore": true
+ },
+ {
+  "conceptId": 10019093,
+  "titleId": "PPSA36956",
+  "allTitleIds": [
+   "PPSA36956"
+  ],
+  "name": "Dice Gambit",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1211/6ef28f03bb334211578726b44c76ee69140d264559f8f1d4.png",
+  "publisher": "SILESIA GAMES SP. Z O.O.",
+  "releaseDate": "2026-12-17T00:00:00Z",
+  "genres": [
+   "Tactical",
+   "Strategy Role Playing Game",
+   "Turn Based Strategy"
+  ],
+  "enriched": true
  },
  {
   "conceptId": 10019094,
@@ -158514,6 +158715,23 @@
    "Mystery",
    "Mystery",
    "Stealth"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10018849,
+  "titleId": "PPSA37151",
+  "allTitleIds": [
+   "PPSA37151"
+  ],
+  "name": "REDSTREAM DISPATCH",
+  "region": "HP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0309/417f6d25e8e21d0f977ae1b96ed2c5512b509990e159a3b3.png",
+  "publisher": "GLACIER LTD",
+  "releaseDate": "2026-12-18T00:00:00Z",
+  "genres": [
+   "Horror",
+   "First Person Shooter"
   ],
   "enriched": true
  },
@@ -159825,6 +160043,23 @@
   "noStore": true
  },
  {
+  "conceptId": 10018337,
+  "titleId": "PPSA37464",
+  "allTitleIds": [
+   "PPSA37464"
+  ],
+  "name": "Fireworks Mania",
+  "region": "EB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2908/25e3c60ed4df84a0a9986373e3aead3b1a9e2f4941d83fb5.png",
+  "publisher": "Laumania ApS",
+  "releaseDate": "2026-12-17T19:00:00Z",
+  "genres": [
+   "Simulation",
+   "Physics Game"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10019375,
   "titleId": "PPSA37470",
   "allTitleIds": [
@@ -160494,6 +160729,23 @@
    "Simulation",
    "First Person Shooter",
    "Physics Game"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10019490,
+  "titleId": "PPSA37617",
+  "allTitleIds": [
+   "PPSA37617"
+  ],
+  "name": "Into the Dead: Our Darkest Days",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0822/f25e6cfb7ec7599057ce0815f36cee49eb03199c20d8f66a.jpg",
+  "publisher": "PRODIGY DESIGN LIMITED",
+  "releaseDate": "2027-03-31T00:00:00Z",
+  "genres": [
+   "Horror",
+   "Action"
   ],
   "enriched": true
  },
@@ -161231,6 +161483,21 @@
   "enriched": true
  },
  {
+  "conceptId": 10019595,
+  "titleId": "PPSA37794",
+  "allTitleIds": [
+   "PPSA37794"
+  ],
+  "name": "SUPER ARABIAN",
+  "region": "JP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1909/c87fcb779909ce3d8526793691d3b16743b8c98d18c87b2e.jpg",
+  "publisher": "SUNSOFT",
+  "genres": [
+   "Action"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10019366,
   "titleId": "PPSA37805",
   "allTitleIds": [
@@ -161322,6 +161589,22 @@
    "Shoot 'Em Up",
    "Shoot 'Em Up",
    "Shoot 'Em Up"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10019279,
+  "titleId": "PPSA37827",
+  "allTitleIds": [
+   "PPSA37827"
+  ],
+  "name": "Curse of the Crimson Stag",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1718/15fe985f4cd65e8dfb35cdf4c80799c2cacbdc93c3cb24b0.png",
+  "publisher": "Daedalic Entertainment GmbH",
+  "genres": [
+   "Adventure",
+   "Mystery"
   ],
   "enriched": true
  },
@@ -162193,6 +162476,23 @@
   "enriched": true
  },
  {
+  "conceptId": 10019756,
+  "titleId": "PPSA38075",
+  "allTitleIds": [
+   "PPSA38075"
+  ],
+  "name": "Arcade Archives 2 RIDGE RACER 2",
+  "region": "JP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/e9b4c32eaacee2e336440918863b801e7e452e20c9a2c008.jpg",
+  "publisher": "HAMSTER CORPORATION",
+  "releaseDate": "2026-12-17T00:00:00Z",
+  "genres": [
+   "Driving/Racing",
+   "Vehicular Combat"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10019757,
   "titleId": "PPSA38076",
   "allTitleIds": [
@@ -162263,6 +162563,26 @@
   "genres": [
    "Family",
    "Children's"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10019763,
+  "titleId": "PPSA38083",
+  "allTitleIds": [
+   "PPSA38083"
+  ],
+  "name": "Dancin' Divas",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0508/976cf4b415e114a64738f7419eb70da11082f0c00fbbc6d0.png",
+  "publisher": "eastasiasoft",
+  "genres": [
+   "Fighting",
+   "Arcade",
+   "Action",
+   "Beat 'Em Up",
+   "Beat 'Em Up",
+   "Beat 'Em Up"
   ],
   "enriched": true
  },
@@ -162386,6 +162706,22 @@
   "releaseDate": "2026-11-05T00:00:00Z",
   "genres": [
    "Action"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10019776,
+  "titleId": "PPSA38100",
+  "allTitleIds": [
+   "PPSA38100"
+  ],
+  "name": "Console Archives Nekozamurai",
+  "region": "JP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/587bf65299127ee202d42fcdb46c7054679b0c183737c366.jpg",
+  "publisher": "HAMSTER CORPORATION",
+  "releaseDate": "2026-12-17T00:00:00Z",
+  "genres": [
+   "Adventure"
   ],
   "enriched": true
  },
@@ -163486,6 +163822,24 @@
   "enriched": true
  },
  {
+  "conceptId": 10019969,
+  "titleId": "PPSA38445",
+  "allTitleIds": [
+   "PPSA38445"
+  ],
+  "name": "FlatOut 4: Total Insanity VR",
+  "region": "EB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0522/8bdb846714b0c16007b2848d112df094c08609e8670e442e.png",
+  "publisher": "Impact Reality, INC.",
+  "releaseDate": "2026-12-15T11:00:00Z",
+  "genres": [
+   "Driving/Racing",
+   "Action",
+   "Vehicular Combat"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10019972,
   "titleId": "PPSA38448",
   "allTitleIds": [
@@ -164030,6 +164384,23 @@
   "enriched": true
  },
  {
+  "conceptId": 10020088,
+  "titleId": "PPSA38607",
+  "allTitleIds": [
+   "PPSA38607"
+  ],
+  "name": "Skautfold: Knight's End",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2810/2d16264612acd0c6dadc98032a4343218375ab2120ba6eef.png",
+  "publisher": "RED ART GAMES",
+  "releaseDate": "2026-12-17T00:00:00Z",
+  "genres": [
+   "Role Playing Games",
+   "Turn Based Strategy"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10020090,
   "titleId": "PPSA38611",
   "allTitleIds": [
@@ -164356,9 +164727,13 @@
   "titleId": "PPSA38730",
   "allTitleIds": [
    "PPSA37624",
+   "PPSA38217",
    "PPSA38730",
+   "PPSA38732",
    "PPSA38770",
-   "PPSA39491"
+   "PPSA38772",
+   "PPSA39491",
+   "PPSA39494"
   ],
   "name": "Fate/EXTRA Record",
   "region": "UP",
@@ -164543,6 +164918,7 @@
    "PPSA39006",
    "PPSA39009",
    "PPSA39195",
+   "PPSA39243",
    "PPSA39271"
   ],
   "name": "Tailbreak",
@@ -165157,6 +165533,25 @@
    "Tactical",
    "Tower Defence",
    "Tower Defence"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10020242,
+  "titleId": "PPSA38912",
+  "allTitleIds": [
+   "PPSA38912"
+  ],
+  "name": "DFootBall - A Drone Soccer Game",
+  "region": "EB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0417/e8405976d5343be04100c86ad550d134990b34cd7392fe2a.png",
+  "publisher": "PIXELATLANTIC ENTERTAINMENT LTD.",
+  "releaseDate": "2026-12-17T00:00:00Z",
+  "genres": [
+   "Sport",
+   "Simulation",
+   "Flight Combat",
+   "Flight Combat"
   ],
   "enriched": true
  },
@@ -166223,6 +166618,26 @@
   "enriched": true
  },
  {
+  "conceptId": 10020436,
+  "titleId": "PPSA39221",
+  "allTitleIds": [
+   "PPSA39221"
+  ],
+  "name": "Merge Match March",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/856a746c04c94bdbbdc5dfcc9dbcabac978aecb445909dd8.png",
+  "publisher": "eastasiasoft",
+  "releaseDate": "2026-12-23T00:00:00Z",
+  "genres": [
+   "Action",
+   "Puzzle",
+   "Hack and Slash",
+   "Strategy Role Playing Game",
+   "Tower Defence"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10017620,
   "titleId": "PPSA39223",
   "allTitleIds": [
@@ -166413,6 +166828,27 @@
   "enriched": true
  },
  {
+  "conceptId": 10019666,
+  "titleId": "PPSA39286",
+  "allTitleIds": [
+   "PPSA39286"
+  ],
+  "name": "Zozo and the Lost Dreams",
+  "region": "EB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0608/198b0cec84ba17ae449521aeafce56c3acec0f8d3be7da97.png",
+  "publisher": "Red Dunes Games",
+  "releaseDate": "2027-12-31T00:00:00Z",
+  "genres": [
+   "Casual",
+   "Adventure",
+   "Action",
+   "Platformer",
+   "Platformer",
+   "Platformer"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10020478,
   "titleId": "PPSA39287",
   "allTitleIds": [
@@ -166599,6 +167035,22 @@
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/5b1d04b3b5ad90469d58228bfb2daaa3a86912daca6eb19a.jpg",
   "publisher": "HAMSTER CORPORATION",
   "releaseDate": "2026-12-10T00:00:00Z",
+  "genres": [
+   "Action"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10020512,
+  "titleId": "PPSA39345",
+  "allTitleIds": [
+   "PPSA39345"
+  ],
+  "name": "Arcade Archives 2 RADICAL RADIAL",
+  "region": "JP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/e914329c111bdb922af251240525454b408fc524d357f142.jpg",
+  "publisher": "HAMSTER CORPORATION",
+  "releaseDate": "2026-12-17T00:00:00Z",
   "genres": [
    "Action"
   ],
@@ -166804,6 +167256,21 @@
    "Simulation",
    "Puzzle",
    "Music/Rhythm"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10020552,
+  "titleId": "PPSA39407",
+  "allTitleIds": [
+   "PPSA39407"
+  ],
+  "name": "Sanitarium Enhanced",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0402/7603e97f24d298fc92b5767cab97d589586a90ebe7bcc19f.png",
+  "publisher": "Ziggurat Interactive, Inc.",
+  "genres": [
+   "Graphic Adventure"
   ],
   "enriched": true
  },
@@ -167405,6 +167872,22 @@
   "enriched": true
  },
  {
+  "conceptId": 10019160,
+  "titleId": "PPSA39645",
+  "allTitleIds": [
+   "PPSA39645"
+  ],
+  "name": "PBA Pro Bowling 2027",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1504/eda1b35c0d541e78418fcb9bdf3278b74e2dcf0a9bb2a2a0.png",
+  "publisher": "Farsight Technologies",
+  "releaseDate": "2026-12-17T18:00:00Z",
+  "genres": [
+   "Sport"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10016955,
   "titleId": "PPSA39654",
   "allTitleIds": [
@@ -167512,6 +167995,23 @@
   "enriched": true
  },
  {
+  "conceptId": 10020688,
+  "titleId": "PPSA39695",
+  "allTitleIds": [
+   "PPSA39695"
+  ],
+  "name": "Aooni The Horror of Blueberry Onsen Plus",
+  "region": "JP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2806/d3d23b0b1d335471e14f23d6e1b7b1e50976b1b3e59b1798.png",
+  "publisher": "Game Studio Inc.",
+  "releaseDate": "2026-12-17T00:00:00Z",
+  "genres": [
+   "Horror",
+   "Mystery"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10020695,
   "titleId": "PPSA39699",
   "allTitleIds": [
@@ -167529,6 +168029,24 @@
    "Fantasy",
    "Flight Combat",
    "Flight Combat"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10020693,
+  "titleId": "PPSA39700",
+  "allTitleIds": [
+   "PPSA39700"
+  ],
+  "name": "SUNSOFT is Back! Retro Game Selection 2",
+  "region": "JP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0308/df5b2f6ec631e905e7ccc9110034b55d00659a07bde8f561.jpg",
+  "publisher": "SUNSOFT",
+  "genres": [
+   "Action",
+   "Role Playing Games",
+   "Beat 'Em Up",
+   "Text Adventure"
   ],
   "enriched": true
  },
@@ -167580,6 +168098,37 @@
   "releaseDate": "2026-11-17T00:00:00Z",
   "genres": [
    "Simulation"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10020694,
+  "titleId": "PPSA39709",
+  "allTitleIds": [
+   "PPSA39709"
+  ],
+  "name": "Ikki",
+  "region": "JP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1708/0182ac62a95a1cb54a80d9f336868908a22a33f8dc503f8e.jpg",
+  "publisher": "SUNSOFT",
+  "genres": [
+   "Action"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10020706,
+  "titleId": "PPSA39712",
+  "allTitleIds": [
+   "PPSA39712"
+  ],
+  "name": "Maharaja",
+  "region": "JP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1805/fc3e2d6071f43aaafff44190960936f4cacb211665ee73db.jpg",
+  "publisher": "SUNSOFT",
+  "genres": [
+   "Role Playing Games",
+   "Text Adventure"
   ],
   "enriched": true
  },
@@ -167663,6 +168212,23 @@
   "genres": [
    "Simulation",
    "Epic"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10020737,
+  "titleId": "PPSA39768",
+  "allTitleIds": [
+   "PPSA39768",
+   "PPSA39770"
+  ],
+  "name": "Village Merchant",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0609/8e5da7c21ac9418018f761d34cfa0a92c7cc08af492d39d7.jpg",
+  "publisher": "PlayWay plc",
+  "releaseDate": "2026-12-18T15:00:00Z",
+  "genres": [
+   "Simulation"
   ],
   "enriched": true
  },
@@ -167990,6 +168556,23 @@
    "Puzzle",
    "Party",
    "Casual"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10020787,
+  "titleId": "PPSA39857",
+  "allTitleIds": [
+   "PPSA39857"
+  ],
+  "name": "STARDUST: Wish of Witch",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0809/6fed8a698f6f890366bebab7fca454563da3a38da4117959.png",
+  "publisher": "Silver Lining Interactive LTD",
+  "releaseDate": "2026-12-14T15:00:00Z",
+  "genres": [
+   "Role Playing Games",
+   "Tactical"
   ],
   "enriched": true
  },
@@ -168724,6 +169307,17 @@
   "enriched": true
  },
  {
+  "conceptId": 10020840,
+  "titleId": "PPSA40085",
+  "allTitleIds": [
+   "PPSA40085"
+  ],
+  "name": "Little YAYMEE! Village",
+  "region": "UB",
+  "enriched": true,
+  "noStore": true
+ },
+ {
   "conceptId": 10020959,
   "titleId": "PPSA40097",
   "allTitleIds": [
@@ -168882,6 +169476,64 @@
   "enriched": true
  },
  {
+  "conceptId": 10020993,
+  "titleId": "PPSA40140",
+  "allTitleIds": [
+   "PPSA40140"
+  ],
+  "name": "Legend of Hand",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0603/6237fd6da4277e48c9d4974acfcc11688b9a5cce0d823cfe.png",
+  "publisher": "Ratalaika Games SL",
+  "releaseDate": "2026-12-18T00:00:00Z",
+  "genres": [
+   "Graphic Adventure",
+   "Epic",
+   "Text Adventure"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10020997,
+  "titleId": "PPSA40145",
+  "allTitleIds": [
+   "PPSA40145",
+   "PPSA40146"
+  ],
+  "name": "Iron Void: Silent Space",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2614/8d5646b756fda011fb09dc60a63065f8fe2f808fdb6525f5.png",
+  "publisher": "SONTEM EUROPE GmbH",
+  "releaseDate": "2026-12-18T00:00:00Z",
+  "genres": [
+   "Action",
+   "Action",
+   "Adventure",
+   "Fantasy",
+   "Flight Combat",
+   "Tactical"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10020705,
+  "titleId": "PPSA40160",
+  "allTitleIds": [
+   "PPSA40160",
+   "PPSA41060"
+  ],
+  "name": "13Z: The Zodiac Trials",
+  "region": "JP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2610/15d03ad8821b0ed37b8c78fb0b01a56bca61b3d862000ca0.png",
+  "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
+  "releaseDate": "2027-01-14T01:00:00Z",
+  "genres": [
+   "Action",
+   "Fantasy"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021010,
   "titleId": "PPSA40168",
   "allTitleIds": [
@@ -169016,6 +169668,22 @@
   "enriched": true
  },
  {
+  "conceptId": 10021025,
+  "titleId": "PPSA40198",
+  "allTitleIds": [
+   "PPSA40198"
+  ],
+  "name": "Outbreak Vengeance",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2512/5f0c1520e0906d876cb16de7fe0f224eb66b8f25bd8d4d96.png",
+  "publisher": "Dead Drop Studios LLC",
+  "releaseDate": "2026-12-18T23:00:00Z",
+  "genres": [
+   "Shoot 'Em Up"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021029,
   "titleId": "PPSA40204",
   "allTitleIds": [
@@ -169082,6 +169750,52 @@
   "enriched": true
  },
  {
+  "conceptId": 10011432,
+  "titleId": "PPSA40227",
+  "allTitleIds": [
+   "PPSA40227",
+   "PPSA40898"
+  ],
+  "name": "Zero Ops",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0800/07f6499f3a23c828caede662ac05164316270780e6d396cb.png",
+  "publisher": "nerkco LLC",
+  "genres": [
+   "Third Person Shooter"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10020979,
+  "titleId": "PPSA40244",
+  "allTitleIds": [
+   "PPSA40244"
+  ],
+  "name": "Once,in Times of Chaos Demo",
+  "region": "HP",
+  "enriched": true,
+  "noStore": true
+ },
+ {
+  "conceptId": 10020828,
+  "titleId": "PPSA40252",
+  "allTitleIds": [
+   "PPSA40252"
+  ],
+  "name": "Titanic Escape Simulator™",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1818/de10e1ac60d96ee29e7a2e5fda6672d8a9ecef2e4fad9639.jpg",
+  "publisher": "Axyos Games Entertainment LLC",
+  "releaseDate": "2026-12-14T16:00:00Z",
+  "genres": [
+   "Role Playing Games",
+   "Simulation",
+   "Graphic Adventure",
+   "Mystery"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10020811,
   "titleId": "PPSA40256",
   "allTitleIds": [
@@ -169129,6 +169843,24 @@
   "genres": [
    "Simulator",
    "Strategy"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021080,
+  "titleId": "PPSA40268",
+  "allTitleIds": [
+   "PPSA40268",
+   "PPSA40269"
+  ],
+  "name": "The Preservation District",
+  "region": "JB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1004/dfda7c3cdeedbc21892d1ec6c2a48a6389214f98962232bb.png",
+  "publisher": "Orca Games Pty Ltd",
+  "releaseDate": "2026-12-18T00:00:00Z",
+  "genres": [
+   "Adventure",
+   "Art Experimental"
   ],
   "enriched": true
  },
@@ -169218,6 +169950,22 @@
    "Platformer",
    "Platformer",
    "Platformer"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021100,
+  "titleId": "PPSA40296",
+  "allTitleIds": [
+   "PPSA40296"
+  ],
+  "name": "NOT OUR KIDS",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1321/8cd2504188123904759596c828ca0d88c2854e86fdef3320.jpg",
+  "publisher": "Pigeon Games S.L.",
+  "genres": [
+   "Horror",
+   "Mystery"
   ],
   "enriched": true
  },
@@ -169411,6 +170159,41 @@
   "enriched": true
  },
  {
+  "conceptId": 10021149,
+  "titleId": "PPSA40373",
+  "allTitleIds": [
+   "PPSA40373"
+  ],
+  "name": "Race Condition",
+  "region": "HB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1020/4e6890e25c3b3e761a8964cc450d64a9c833934426629df0.jpg",
+  "publisher": "Q&A Sp. z o.o.",
+  "releaseDate": "2026-12-18T10:00:00Z",
+  "genres": [
+   "Simulation",
+   "Driving/Racing",
+   "Arcade"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021152,
+  "titleId": "PPSA40375",
+  "allTitleIds": [
+   "PPSA40375"
+  ],
+  "name": "Aooni2",
+  "region": "JP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1907/91d871f5635effd005179737c71db73682558238e5d4cefb.png",
+  "publisher": "Game Studio Inc.",
+  "releaseDate": "2026-12-17T00:00:00Z",
+  "genres": [
+   "Horror",
+   "Mystery"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10019480,
   "titleId": "PPSA40382",
   "allTitleIds": [
@@ -169483,7 +170266,8 @@
   "conceptId": 10021173,
   "titleId": "PPSA40414",
   "allTitleIds": [
-   "PPSA40414"
+   "PPSA40414",
+   "PPSA41423"
   ],
   "name": "Draw It, Human!",
   "region": "JB",
@@ -169526,6 +170310,23 @@
   "genres": [
    "Puzzle",
    "Art Experimental"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021185,
+  "titleId": "PPSA40430",
+  "allTitleIds": [
+   "PPSA40430"
+  ],
+  "name": "Yolk & Yonder",
+  "region": "JB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1300/d71d6ea3c592dbb7605c64fdea0e734940c864b4889d66c5.png",
+  "publisher": "FaGames Studio",
+  "releaseDate": "2026-12-18T00:00:00Z",
+  "genres": [
+   "Puzzle",
+   "Maze"
   ],
   "enriched": true
  },
@@ -169579,6 +170380,25 @@
   "enriched": true
  },
  {
+  "conceptId": 10018500,
+  "titleId": "PPSA40456",
+  "allTitleIds": [
+   "PPSA40456"
+  ],
+  "name": "You're Nuts!",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2711/9cb65710e38900a65aa40d45595c2f4e40a7681ed40a8f11.png",
+  "publisher": "EP Games",
+  "releaseDate": "2026-12-15T18:00:00Z",
+  "genres": [
+   "Puzzle",
+   "Unique",
+   "Party",
+   "Maze"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021201,
   "titleId": "PPSA40458",
   "allTitleIds": [
@@ -169610,6 +170430,21 @@
   "genres": [
    "Puzzle",
    "Maze"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021204,
+  "titleId": "PPSA40460",
+  "allTitleIds": [
+   "PPSA40460"
+  ],
+  "name": "Moon Garden: First Light",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1322/2d59070db88f8e41ebbb3e138b317ed3ad6390729987721e.png",
+  "publisher": "FMV Interactive Studio LLC",
+  "genres": [
+   "Puzzle"
   ],
   "enriched": true
  },
@@ -169646,6 +170481,27 @@
    "Simulator",
    "Mystery",
    "Physics Game"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021217,
+  "titleId": "PPSA40477",
+  "allTitleIds": [
+   "PPSA40477"
+  ],
+  "name": "Christmas Pickle 2",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2713/f9797e631e6f33ad389c0a141918dde22376caa17b114b67.jpg",
+  "publisher": "ONEVISION GAMES",
+  "releaseDate": "2026-12-18T00:00:00Z",
+  "genres": [
+   "Horror",
+   "Action",
+   "Puzzle",
+   "Mystery",
+   "Mystery",
+   "Maze"
   ],
   "enriched": true
  },
@@ -170004,6 +170860,42 @@
   "enriched": true
  },
  {
+  "conceptId": 10021281,
+  "titleId": "PPSA40589",
+  "allTitleIds": [
+   "PPSA40589",
+   "PPSA40590",
+   "PPSA40591",
+   "PPSA40592"
+  ],
+  "name": "Two-String Kite",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1817/0c91e20d323c60ec003cf78404e8befd01d664214681c759.png",
+  "publisher": "Game Achievements Ltd",
+  "genres": [
+   "Casual"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021282,
+  "titleId": "PPSA40593",
+  "allTitleIds": [
+   "PPSA40593",
+   "PPSA40594",
+   "PPSA40595",
+   "PPSA40596"
+  ],
+  "name": "Paper Plane Post",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1817/f2598b6549e754b8e77ecee54470cc3dad77e377225300fa.png",
+  "publisher": "Game Achievements Ltd",
+  "genres": [
+   "Casual"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021283,
   "titleId": "PPSA40597",
   "allTitleIds": [
@@ -170068,6 +170960,57 @@
   "genres": [
    "Casual",
    "Card Game"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021034,
+  "titleId": "PPSA40616",
+  "allTitleIds": [
+   "PPSA40616"
+  ],
+  "name": "Haul Yeah!",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1910/df37e63c466ffb5cbbcff9a22b5d679b0400c7a5f526c68e.png",
+  "publisher": "Moonjump Pty Ltd",
+  "releaseDate": "2026-12-16T00:00:00Z",
+  "genres": [
+   "Simulation",
+   "Driving/Racing",
+   "Physics Game"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021299,
+  "titleId": "PPSA40618",
+  "allTitleIds": [
+   "PPSA40618"
+  ],
+  "name": "A Game About Cleaning A Lake",
+  "region": "EB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0318/9bbcce38ac259a0fba212d760e8c51ff1a73c336d04cdba4.jpg",
+  "publisher": "OWN IT SOLUTIONS SA",
+  "releaseDate": "2026-12-17T16:00:00Z",
+  "genres": [
+   "Simulation",
+   "Casual"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021300,
+  "titleId": "PPSA40620",
+  "allTitleIds": [
+   "PPSA40620"
+  ],
+  "name": "Rock, Paper, Rumble",
+  "region": "HP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1822/f13e3af3a550a7fd1f4734a01bc4c25ff151683d5af318ab.png",
+  "publisher": "A-Z COMPUTERS",
+  "releaseDate": "2026-12-15T00:00:00Z",
+  "genres": [
+   "Turn Based Strategy"
   ],
   "enriched": true
  },
@@ -170217,6 +171160,25 @@
   "enriched": true
  },
  {
+  "conceptId": 10020635,
+  "titleId": "PPSA40662",
+  "allTitleIds": [
+   "PPSA39586",
+   "PPSA40662",
+   "PPSA40663",
+   "PPSA40664"
+  ],
+  "name": "Catch the Culprit: Detective Charlie & Revenger Sam",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2906/a6ad496ce52ffa00f1736232f5fd8859c0d04434b392ac9d.png",
+  "publisher": "4D CREATIVITY & TECHNOLOGY",
+  "releaseDate": "2026-12-17T00:00:00Z",
+  "genres": [
+   "Puzzle"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021172,
   "titleId": "PPSA40667",
   "allTitleIds": [
@@ -170348,6 +171310,23 @@
   "releaseDate": "2026-12-04T00:00:00Z",
   "genres": [
    "Action",
+   "Fantasy"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10014061,
+  "titleId": "PPSA40714",
+  "allTitleIds": [
+   "PPSA40714"
+  ],
+  "name": "Panzer Dragoon Zwei: Remake",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2710/90a857b45225a30131923cbc207bbd3ff66b6c631566fcf1.jpg",
+  "publisher": "FOREVER ENTERTAINMENT S. A.",
+  "releaseDate": "2027-01-21T11:00:00Z",
+  "genres": [
+   "Shooter",
    "Fantasy"
   ],
   "enriched": true
@@ -170607,6 +171586,25 @@
   "enriched": true
  },
  {
+  "conceptId": 234788,
+  "titleId": "PPSA40810",
+  "allTitleIds": [
+   "PPSA40810",
+   "PPSA40811"
+  ],
+  "name": "Darwin Project",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/img/cfn/11307O2R5om1F9dorPQgsieoMdVS8yhwfAJNXmCNagqRXLfoeqgykbL6LAHGdah9cNgpIBjOubVXlOb4iitg95SdQhkQPIrn.png",
+  "publisher": "COVALENT MEDIA",
+  "releaseDate": "2020-01-14T00:00:00Z",
+  "genres": [
+   "Action",
+   "Action",
+   "Combat"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021430,
   "titleId": "PPSA40815",
   "allTitleIds": [
@@ -170757,6 +171755,23 @@
   "enriched": true
  },
  {
+  "conceptId": 10021439,
+  "titleId": "PPSA40934",
+  "allTitleIds": [
+   "PPSA40934"
+  ],
+  "name": "Santa Claus vs Aliens",
+  "region": "HB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0715/494ff04b267637c887330078a94ce8bc9e61114897d28272.png",
+  "publisher": "WENDELL JANIO ANDRADE BEZERRA DESENVOLVIMENTO DE SOFTWARE LTDA",
+  "releaseDate": "2026-12-18T00:00:00Z",
+  "genres": [
+   "Shooter",
+   "Vehicular Combat"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021441,
   "titleId": "PPSA40936",
   "allTitleIds": [
@@ -170806,6 +171821,24 @@
   "genres": [
    "Puzzle",
    "Maze"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10003729,
+  "titleId": "PPSA40946",
+  "allTitleIds": [
+   "PPSA40946",
+   "PPSA40947",
+   "PPSA40948"
+  ],
+  "name": "Don't Be Afraid",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202112/0607/rtpWnQMHrVm3jzpIqSvjoDPU.jpg",
+  "publisher": "Eneida Games S.A.",
+  "genres": [
+   "Horror",
+   "Mystery"
   ],
   "enriched": true
  },
@@ -170898,6 +171931,22 @@
   "enriched": true
  },
  {
+  "conceptId": 10021538,
+  "titleId": "PPSA40997",
+  "allTitleIds": [
+   "PPSA40997"
+  ],
+  "name": "Minigolf Brake!",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1013/d40bb33dcdd54240edfe21206c4dc0738b28dc65fb9bc698.jpg",
+  "publisher": "Revulo Games sp. z o. o.",
+  "releaseDate": "2026-12-18T00:00:00Z",
+  "genres": [
+   "Sport"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021541,
   "titleId": "PPSA41002",
   "allTitleIds": [
@@ -170948,6 +171997,27 @@
   "enriched": true
  },
  {
+  "conceptId": 10021555,
+  "titleId": "PPSA41017",
+  "allTitleIds": [
+   "PPSA41017"
+  ],
+  "name": "Walter Walnut",
+  "region": "HB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0819/876274dbdf7b45686f12aa3077ed8e67f7235b1afb8f8412.jpg",
+  "publisher": "Q&A Sp. z o.o.",
+  "releaseDate": "2026-12-18T10:00:00Z",
+  "genres": [
+   "Casual",
+   "Adventure",
+   "Action",
+   "Platformer",
+   "Platformer",
+   "Platformer"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021559,
   "titleId": "PPSA41027",
   "allTitleIds": [
@@ -170985,6 +172055,22 @@
   "enriched": true
  },
  {
+  "conceptId": 10021573,
+  "titleId": "PPSA41048",
+  "allTitleIds": [
+   "PPSA41048"
+  ],
+  "name": "Dead Cute Closing Time: Zombies After Hours",
+  "region": "HP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0702/e9ae04929f2a94d0d61ea3ca3baa710c515e30c72e579bce.png",
+  "publisher": "A-Z COMPUTERS",
+  "releaseDate": "2026-12-17T00:00:00Z",
+  "genres": [
+   "First Person Shooter"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021577,
   "titleId": "PPSA41049",
   "allTitleIds": [
@@ -170998,6 +172084,40 @@
   "genres": [
    "Horror",
    "Mystery"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021579,
+  "titleId": "PPSA41052",
+  "allTitleIds": [
+   "PPSA41052"
+  ],
+  "name": "Grid & Loot",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2215/13a91ee98cb0e7a987d1da7d70079d92e9fbcbe36219aee0.png",
+  "publisher": "Cube Games",
+  "releaseDate": "2026-12-15T00:00:00Z",
+  "genres": [
+   "Role Playing Games",
+   "Fantasy",
+   "Turn Based Strategy"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021598,
+  "titleId": "PPSA41075",
+  "allTitleIds": [
+   "PPSA41075"
+  ],
+  "name": "Mille-Feuille Stolen Harvest",
+  "region": "HB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0521/818bd8e12bb3c6de18cf4fa7c2618a72db491e665616af84.png",
+  "publisher": "Leonardo Prado Cosenza trading as Synnergy Circle Games",
+  "genres": [
+   "Role Playing Games",
+   "Fantasy"
   ],
   "enriched": true
  },
@@ -171058,6 +172178,24 @@
   "enriched": true
  },
  {
+  "conceptId": 10021661,
+  "titleId": "PPSA41145",
+  "allTitleIds": [
+   "PPSA41145"
+  ],
+  "name": "Spellthief Erinn",
+  "region": "HB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0816/4a64d033929362516dfa23b52210f2aefefd2821ac464f05.png",
+  "publisher": "Leonardo Prado Cosenza trading as Synnergy Circle Games",
+  "genres": [
+   "Puzzle",
+   "Arcade",
+   "Platformer",
+   "Dungeon Crawler"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021696,
   "titleId": "PPSA41190",
   "allTitleIds": [
@@ -171086,6 +172224,22 @@
   "publisher": "Kanuni games oyun YAZILIM VE Pazarlama Ticaret limited Sirketi",
   "genres": [
    "Turn Based Strategy"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021715,
+  "titleId": "PPSA41207",
+  "allTitleIds": [
+   "PPSA41207"
+  ],
+  "name": "Shapes to Hell",
+  "region": "HB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2021/f8921e89f95fc15ee34b8d2f2e642bd9e87851df126fd582.png",
+  "publisher": "SOUZA E COSTA DESENVOLVIMENTO DE SISTEMAS LTDA",
+  "releaseDate": "2026-12-14T00:00:00Z",
+  "genres": [
+   "Shoot 'Em Up"
   ],
   "enriched": true
  },
@@ -171156,6 +172310,22 @@
   "enriched": true
  },
  {
+  "conceptId": 10021771,
+  "titleId": "PPSA41276",
+  "allTitleIds": [
+   "PPSA41276"
+  ],
+  "name": "Super Trix's Adventures: Heart of the Forest",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2420/70e7215397202f8d08f98ea3943f7e477c3159bc74fd43ae.png",
+  "publisher": "Kanuni games oyun YAZILIM VE Pazarlama Ticaret limited Sirketi",
+  "genres": [
+   "Action",
+   "Platformer"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021776,
   "titleId": "PPSA41284",
   "allTitleIds": [
@@ -171170,6 +172340,100 @@
    "Casual",
    "Puzzle",
    "Trivia/Quiz"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021781,
+  "titleId": "PPSA41289",
+  "allTitleIds": [
+   "PPSA41289"
+  ],
+  "name": "Christmas Toys Restoration",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2607/d41195f7c0316b99b0cf39bcfc649f9a6c8d1986945a6797.png",
+  "publisher": "Take IT Studio! Sp. z o.o.",
+  "releaseDate": "2026-12-16T00:00:00Z",
+  "genres": [
+   "Casual",
+   "Casual",
+   "Simulation",
+   "Art Experimental",
+   "Physics Game",
+   "Development"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021765,
+  "titleId": "PPSA41296",
+  "allTitleIds": [
+   "PPSA41296"
+  ],
+  "name": "Gas N Cars",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0109/02a0d59aa6c7907444b74d95ecdd7d915c130bf0192e8309.png",
+  "publisher": "KALANK",
+  "genres": [
+   "Simulation",
+   "Physics Game"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021795,
+  "titleId": "PPSA41302",
+  "allTitleIds": [
+   "PPSA41302"
+  ],
+  "name": "Too Many Gulls",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/e1e63391aacb24ac47562252010a1b096abdb093874343b0.jpg",
+  "publisher": "Pigeon Games S.L.",
+  "genres": [
+   "Strategy",
+   "Tower Defence"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 234377,
+  "titleId": "PPSA41324",
+  "allTitleIds": [
+   "PPSA41320",
+   "PPSA41324"
+  ],
+  "name": "Yooka-Laylee and the Impossible Lair",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA16139_00/1/i_49fc8fa4c430bb720b7387920805f499b84380dafbe79a24ba01eaa6639cbc77/i/pic0.png",
+  "publisher": "PLAYTONIC LTD",
+  "releaseDate": "2019-10-07T00:00:00Z",
+  "genres": [
+   "Puzzle",
+   "Adventure",
+   "Action",
+   "Platformer",
+   "Platformer",
+   "Platformer"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021822,
+  "titleId": "PPSA41329",
+  "allTitleIds": [
+   "PPSA41329"
+  ],
+  "name": "Shadow Gangs Zero",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2721/d860776f3fbcd331c06bab481ee6eec97a213ec75dea9961.png",
+  "publisher": "JKM CORP LTD",
+  "releaseDate": "2026-12-15T00:00:00Z",
+  "genres": [
+   "Arcade",
+   "Action",
+   "Beat 'Em Up",
+   "Hack and Slash"
   ],
   "enriched": true
  },
@@ -171190,6 +172454,56 @@
   "enriched": true
  },
  {
+  "conceptId": 10021840,
+  "titleId": "PPSA41350",
+  "allTitleIds": [
+   "PPSA41350"
+  ],
+  "name": "Haunted! But Sorted.",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0501/03dbce86b804c2ee995ba33dfc0440d8bf608c5df462f47f.png",
+  "publisher": "Wellborn Creative Limited",
+  "genres": [
+   "Puzzle",
+   "Horror"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021856,
+  "titleId": "PPSA41368",
+  "allTitleIds": [
+   "PPSA41368"
+  ],
+  "name": "Brawlmancer",
+  "region": "HB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3012/aad780d279264fc8e2289e30e778d58586afb6a4f499c791.png",
+  "publisher": "WENDELL JANIO ANDRADE BEZERRA DESENVOLVIMENTO DE SOFTWARE LTDA",
+  "releaseDate": "2026-12-18T00:00:00Z",
+  "genres": [
+   "Strategy",
+   "Fantasy"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021867,
+  "titleId": "PPSA41381",
+  "allTitleIds": [
+   "PPSA41381"
+  ],
+  "name": "Captain Puff Survivors",
+  "region": "JB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/5d3dd95278218c3d4242a35fb65e0317c41930c89687f5a6.png",
+  "publisher": "Valdir de Freitas Vicente trading as MVCAO Studios",
+  "genres": [
+   "Action",
+   "Role Playing Games",
+   "Shoot 'Em Up"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021869,
   "titleId": "PPSA41384",
   "allTitleIds": [
@@ -171200,6 +172514,129 @@
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0415/590ffdf1f851a5102b7bde62c1ad9678c7199ce3f642d388.jpg",
   "publisher": "Benoit Varasse trading as Pix Arts",
   "releaseDate": "2026-12-12T00:00:00Z",
+  "genres": [
+   "Party",
+   "Board Game"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021908,
+  "titleId": "PPSA41428",
+  "allTitleIds": [
+   "PPSA41428"
+  ],
+  "name": "City of Hunger",
+  "region": "JB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1016/8856582ef530d39dd80fd56c46201525ef0521d513742345.jpg",
+  "publisher": "Valdir de Freitas Vicente trading as MVCAO Studios",
+  "releaseDate": "2026-12-19T00:00:00Z",
+  "genres": [
+   "Horror",
+   "Action",
+   "Third Person Shooter",
+   "Third Person Shooter"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021929,
+  "titleId": "PPSA41457",
+  "allTitleIds": [
+   "PPSA41457"
+  ],
+  "name": "Christmas Cleanup",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0409/6e171d20d7cf000b3fb0b23ef8b0ffcb7a7eb434b57d988d.png",
+  "publisher": "Indie Games Starter Sp. z o.o.",
+  "releaseDate": "2026-12-17T15:00:00Z",
+  "genres": [
+   "Casual"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021936,
+  "titleId": "PPSA41466",
+  "allTitleIds": [
+   "PPSA41466"
+  ],
+  "name": "Nitro Drift Racer",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1002/adcafd9d94281e7e9ef2ce4206517757f8803f6f248d6b02.jpg",
+  "publisher": "Benoit Varasse trading as Pix Arts",
+  "releaseDate": "2026-12-18T00:00:00Z",
+  "genres": [
+   "Driving/Racing"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021956,
+  "titleId": "PPSA41486",
+  "allTitleIds": [
+   "PPSA41486"
+  ],
+  "name": "GALACTIC GLORY: COLOSSEUM",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1217/04ca9dbcf0171bc89838490e8b71feb99ffb589c7fd7f10e.jpg",
+  "publisher": "Pigeon Games S.L.",
+  "genres": [
+   "Strategy",
+   "Development"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10020780,
+  "titleId": "PPSA41490",
+  "allTitleIds": [
+   "PPSA41490"
+  ],
+  "name": "DungeonBox",
+  "region": "UB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0821/c11377732def109757aefa824ec601f66d9d0b6e56f0206b.png",
+  "publisher": "Foxtail Games LLC",
+  "releaseDate": "2026-12-21T00:00:00Z",
+  "genres": [
+   "Role Playing Games",
+   "Party",
+   "Fantasy"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021960,
+  "titleId": "PPSA41491",
+  "allTitleIds": [
+   "PPSA41491"
+  ],
+  "name": "Whispers of Brokenwood",
+  "region": "EP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0922/c54a521412ea6eb865c5b37ff290b2128b6147a1abb5f123.jpg",
+  "publisher": "Wild Sphere S.L.",
+  "releaseDate": "2026-12-18T13:00:00Z",
+  "genres": [
+   "Adventure",
+   "Action",
+   "Adventure",
+   "Fantasy",
+   "Fantasy",
+   "Platformer"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021996,
+  "titleId": "PPSA41540",
+  "allTitleIds": [
+   "PPSA41540"
+  ],
+  "name": "Pro Roulette",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1104/9b384a42302cf1efa7d85b91c6499da70c1b8a017296f59b.jpg",
+  "publisher": "Benoit Varasse trading as Pix Arts",
+  "releaseDate": "2026-12-19T00:00:00Z",
   "genres": [
    "Party",
    "Board Game"

@@ -87769,23 +87769,6 @@
   "enriched": true
  },
  {
-  "conceptId": 234701,
-  "titleId": "CUSA16800",
-  "allTitleIds": [
-   "CUSA16800",
-   "CUSA26501"
-  ],
-  "name": "Barton Lynch Pro Surfing",
-  "region": "EP",
-  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202311/1409/13601cdb83d9a41b86b3a9a8dcec727a3ddc94a7a5ac8a94.jpg",
-  "publisher": "BUNGARRA SOFTWARE PTY LTD",
-  "releaseDate": "2023-11-17T00:00:00Z",
-  "genres": [
-   "Sport"
-  ],
-  "enriched": true
- },
- {
   "conceptId": 232395,
   "titleId": "CUSA16803",
   "allTitleIds": [
@@ -119090,6 +119073,23 @@
   "region": "UP",
   "enriched": true,
   "noStore": true
+ },
+ {
+  "conceptId": 234701,
+  "titleId": "CUSA26501",
+  "allTitleIds": [
+   "CUSA16800",
+   "CUSA26501"
+  ],
+  "name": "Barton Lynch Pro Surfing",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202311/1409/13601cdb83d9a41b86b3a9a8dcec727a3ddc94a7a5ac8a94.jpg",
+  "publisher": "BUNGARRA SOFTWARE PTY LTD",
+  "releaseDate": "2023-11-17T00:00:00Z",
+  "genres": [
+   "Sport"
+  ],
+  "enriched": true
  },
  {
   "conceptId": 10002034,
@@ -172413,6 +172413,23 @@
   "enriched": true
  },
  {
+  "conceptId": 10006804,
+  "titleId": "CUSA39167",
+  "allTitleIds": [
+   "CUSA39167",
+   "CUSA39168",
+   "CUSA39170"
+  ],
+  "name": "Bumble Bloom",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2923/d1ab8ce5abc163db19c4183333eb398830fe83e9a64637f7.png",
+  "publisher": "Game Achievements Ltd",
+  "genres": [
+   "Casual"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10006805,
   "titleId": "CUSA39171",
   "allTitleIds": [
@@ -172426,6 +172443,24 @@
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202404/2311/60ea2c995b868ec1cbd0cbda4ba8894fd102d177685c4f57.jpg",
   "publisher": "Game Achievements Ltd",
   "releaseDate": "2024-05-25T23:00:00Z",
+  "genres": [
+   "Casual"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10006806,
+  "titleId": "CUSA39175",
+  "allTitleIds": [
+   "CUSA39175",
+   "CUSA39176",
+   "CUSA39177",
+   "CUSA39178"
+  ],
+  "name": "Tightrope Tabby",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2223/72e04f81b1467fb121a5a02037a4941f6a90c2eafd548c2f.png",
+  "publisher": "Game Achievements Ltd",
   "genres": [
    "Casual"
   ],
@@ -172949,6 +172984,24 @@
    "Casual",
    "Puzzle",
    "Graphic Adventure"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10006877,
+  "titleId": "CUSA39381",
+  "allTitleIds": [
+   "CUSA39381",
+   "CUSA39382",
+   "CUSA39383",
+   "CUSA39384"
+  ],
+  "name": "Burrow Bakery",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2320/04a8462cd027e3e55eb25b74eb2ac07a2c1c5d5b81938cca.png",
+  "publisher": "Game Achievements Ltd",
+  "genres": [
+   "Casual"
   ],
   "enriched": true
  },
@@ -202710,24 +202763,6 @@
   "releaseDate": "2024-06-30T00:00:00Z",
   "genres": [
    "Simulation"
-  ],
-  "enriched": true
- },
- {
-  "conceptId": 10009948,
-  "titleId": "CUSA46765",
-  "allTitleIds": [
-   "CUSA46765",
-   "CUSA46766",
-   "CUSA60407"
-  ],
-  "name": "Aquapark io",
-  "region": null,
-  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202312/1321/04422c7208f336b86d188804cd91d7f539991bd816bb939b.jpg",
-  "publisher": "QUBICGAMES SP. Z O.O.",
-  "genres": [
-   "Driving/Racing",
-   "Party"
   ],
   "enriched": true
  },
@@ -268101,6 +268136,17 @@
   "enriched": true
  },
  {
+  "conceptId": 10017413,
+  "titleId": "CUSA57290",
+  "allTitleIds": [
+   "CUSA57290"
+  ],
+  "name": "Old Boy",
+  "region": "EP",
+  "enriched": true,
+  "noStore": true
+ },
+ {
   "conceptId": 10017381,
   "titleId": "CUSA57291",
   "allTitleIds": [
@@ -273076,7 +273122,7 @@
    "CUSA57959"
   ],
   "name": "W4IFU Station",
-  "region": null,
+  "region": "EP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0617/d36c2d4b0342143a94951f7709869e270be2e3875e438b1c.png",
   "publisher": "Somequest Sp. z o. o.",
   "releaseDate": "2026-12-23T10:00:00Z",
@@ -281656,6 +281702,23 @@
   "enriched": true
  },
  {
+  "conceptId": 10019571,
+  "titleId": "CUSA59294",
+  "allTitleIds": [
+   "CUSA59294"
+  ],
+  "name": "Arcade Archives 2 GAIAPOLIS",
+  "region": "JP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0901/2bf23534082a41a8965ef66754e3e5f68dc22bf4367976eb.jpg",
+  "publisher": "HAMSTER CORPORATION",
+  "releaseDate": "2026-12-24T00:00:00Z",
+  "genres": [
+   "Action",
+   "Fantasy"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10019574,
   "titleId": "CUSA59295",
   "allTitleIds": [
@@ -284457,7 +284520,7 @@
    "CUSA60359"
   ],
   "name": "Cat Over Here!",
-  "region": null,
+  "region": "HB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202607/0811/603e931438f08d779ecf4022a48057fb90d586d9b422bded.png",
   "publisher": "Dinomore Games Yazilim Oyun Teknolojileri Limited Sirketi",
   "releaseDate": "2026-08-28T23:00:00Z",
@@ -284735,7 +284798,7 @@
    "CUSA59871"
   ],
   "name": "I Want to Play the Villain!",
-  "region": null,
+  "region": "EP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1712/21b93296c536fe994920fdd75990bf10279676db561dafb7.jpg",
   "publisher": "Ohhio s.r.o.",
   "releaseDate": "2027-12-31T00:00:00Z",
@@ -285308,6 +285371,18 @@
   ],
   "name": "Fubo",
   "region": "HP",
+  "enriched": true,
+  "noStore": true
+ },
+ {
+  "conceptId": 10020509,
+  "titleId": "CUSA59966",
+  "allTitleIds": [
+   "CUSA59966",
+   "CUSA60358"
+  ],
+  "name": "【体験版】 ダンジョンアーティファクト",
+  "region": "JP",
   "enriched": true,
   "noStore": true
  },
@@ -286163,7 +286238,7 @@
    "CUSA60109"
   ],
   "name": "Hero Making Tycoon",
-  "region": null,
+  "region": "UP",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/b7512950195022b99b92d0a9a3cd0ac2456beaeca6aeb22a.jpg",
   "publisher": "QUBICGAMES SP. Z O.O.",
   "releaseDate": "2026-12-25T00:00:00Z",
@@ -286778,7 +286853,7 @@
    "CUSA60180"
   ],
   "name": "Lumi: A Cat in the Mist",
-  "region": null,
+  "region": "UB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1212/bad78725b210348fcf69ad0e77d9e24b869e7b930f99e34c.png",
   "publisher": "COMMANDO PANDA  SP. Z O.O.",
   "releaseDate": "2026-12-31T00:00:00Z",
@@ -288001,18 +288076,6 @@
   "enriched": true
  },
  {
-  "conceptId": 10020509,
-  "titleId": "CUSA60358",
-  "allTitleIds": [
-   "CUSA59966",
-   "CUSA60358"
-  ],
-  "name": "【体験版】 ダンジョンアーティファクト",
-  "region": "JP",
-  "enriched": true,
-  "noStore": true
- },
- {
   "conceptId": 10021484,
   "titleId": "CUSA60370",
   "allTitleIds": [
@@ -288213,6 +288276,17 @@
   "enriched": true
  },
  {
+  "conceptId": 10021528,
+  "titleId": "CUSA60392",
+  "allTitleIds": [
+   "CUSA60392"
+  ],
+  "name": "Mewseum: Masterpieces",
+  "region": "EP",
+  "enriched": true,
+  "noStore": true
+ },
+ {
   "conceptId": 10021530,
   "titleId": "CUSA60393",
   "allTitleIds": [
@@ -288375,6 +288449,24 @@
   "enriched": true
  },
  {
+  "conceptId": 10009948,
+  "titleId": "CUSA60407",
+  "allTitleIds": [
+   "CUSA46765",
+   "CUSA46766",
+   "CUSA60407"
+  ],
+  "name": "Aquapark io",
+  "region": "UP",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202312/1321/04422c7208f336b86d188804cd91d7f539991bd816bb939b.jpg",
+  "publisher": "QUBICGAMES SP. Z O.O.",
+  "genres": [
+   "Driving/Racing",
+   "Party"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021566,
   "titleId": "CUSA60408",
   "allTitleIds": [
@@ -288524,7 +288616,7 @@
    "CUSA60434"
   ],
   "name": "Tidy Up The Christmas Shop",
-  "region": null,
+  "region": "HB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1614/62e2ba3886315ff2ae0b1ff90cd59712cb7b8782f2370a3f.png",
   "publisher": "Dinomore Games Yazilim Oyun Teknolojileri Limited Sirketi",
   "releaseDate": "2026-12-25T00:00:00Z",
@@ -288536,6 +288628,17 @@
    "Children's"
   ],
   "enriched": true
+ },
+ {
+  "conceptId": 10021648,
+  "titleId": "CUSA60438",
+  "allTitleIds": [
+   "CUSA60438"
+  ],
+  "name": "Animal Legends: King of the Forest",
+  "region": null,
+  "enriched": true,
+  "noStore": true
  },
  {
   "conceptId": 10021650,
@@ -288842,6 +288945,17 @@
   "enriched": true
  },
  {
+  "conceptId": 10021723,
+  "titleId": "CUSA60471",
+  "allTitleIds": [
+   "CUSA60471"
+  ],
+  "name": "GEMS PUZZLE",
+  "region": null,
+  "enriched": true,
+  "noStore": true
+ },
+ {
   "conceptId": 10020506,
   "titleId": "CUSA60473",
   "allTitleIds": [
@@ -288957,6 +289071,26 @@
   "enriched": true
  },
  {
+  "conceptId": 10021750,
+  "titleId": "CUSA60483",
+  "allTitleIds": [
+   "CUSA60483",
+   "CUSA60622"
+  ],
+  "name": "Meltopia",
+  "region": "HB",
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/2313/4f7102f77068e3a1747153d65641f64e18b59b4d663bb6ca.jpg",
+  "publisher": "SIA \"ABS Legal\"",
+  "releaseDate": "2027-02-05T10:00:00Z",
+  "genres": [
+   "Casual",
+   "Simulator",
+   "Graphic Adventure",
+   "Physics Game"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10021759,
   "titleId": "CUSA60487",
   "allTitleIds": [
@@ -289007,12 +289141,14 @@
  },
  {
   "conceptId": 10021772,
-  "titleId": "CUSA60493",
+  "titleId": "CUSA60491",
   "allTitleIds": [
+   "CUSA60491",
+   "CUSA60492",
    "CUSA60493"
   ],
   "name": "Minimal Chroma Enigma",
-  "region": null,
+  "region": "JB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/2100/bfe97615e5279c51804515ac4871dfd01ffb5eafabdc1c43.png",
   "publisher": "Orca Games Pty Ltd",
   "releaseDate": "2026-12-30T00:00:00Z",
@@ -289059,6 +289195,7 @@
   "conceptId": 10021791,
   "titleId": "CUSA60500",
   "allTitleIds": [
+   "CUSA60497",
    "CUSA60500"
   ],
   "name": "Legolast Tiny Builder",
@@ -289104,7 +289241,7 @@
    "CUSA60506"
   ],
   "name": "Mistkeeper",
-  "region": null,
+  "region": "HB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2521/c2068707bc1930c369a6e963db55c154534544bfa441d3ac.png",
   "publisher": "SOUZA E COSTA DESENVOLVIMENTO DE SISTEMAS LTDA",
   "releaseDate": "2026-12-21T00:00:00Z",
@@ -289223,6 +289360,22 @@
   "releaseDate": "2029-12-31T00:00:00Z",
   "genres": [
    "Simulator"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10021845,
+  "titleId": "CUSA60519",
+  "allTitleIds": [
+   "CUSA60519"
+  ],
+  "name": "Ruckus Express: The Missing Finale",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2919/0901a8bc5d5de8c37b6417341ef592dc20dfb85750422d8d.png",
+  "publisher": "Kanuni games oyun YAZILIM VE Pazarlama Ticaret limited Sirketi",
+  "genres": [
+   "Adventure",
+   "Mystery"
   ],
   "enriched": true
  },
@@ -289535,7 +289688,7 @@
    "CUSA60564"
   ],
   "name": "Haunted! But Sorted.",
-  "region": null,
+  "region": "UB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0501/03dbce86b804c2ee995ba33dfc0440d8bf608c5df462f47f.png",
   "publisher": "Wellborn Creative Limited",
   "genres": [
@@ -289602,7 +289755,7 @@
    "CUSA60583"
   ],
   "name": "Beltbound",
-  "region": null,
+  "region": "HB",
   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0922/7c246e4aed9232f0eefcdcbe9f64137b64fc30b0d75c5518.png",
   "publisher": "SOUZA E COSTA DESENVOLVIMENTO DE SISTEMAS LTDA",
   "releaseDate": "2026-12-28T00:00:00Z",
@@ -289813,6 +289966,25 @@
   "enriched": true
  },
  {
+  "conceptId": 10022121,
+  "titleId": "CUSA60617",
+  "allTitleIds": [
+   "CUSA60617",
+   "CUSA60618",
+   "CUSA60619"
+  ],
+  "name": "The Witch's Errand",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/2522/0afdc037c63de043b614fce5038e056ba8aa1e15a4dc85e7.png",
+  "publisher": "Orca Games Pty Ltd",
+  "releaseDate": "2027-01-31T00:00:00Z",
+  "genres": [
+   "Puzzle",
+   "Board Game"
+  ],
+  "enriched": true
+ },
+ {
   "conceptId": 10022123,
   "titleId": "CUSA60623",
   "allTitleIds": [
@@ -289860,6 +290032,93 @@
   "releaseDate": "2027-12-31T00:00:00Z",
   "genres": [
    "Driving/Racing"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10022136,
+  "titleId": "CUSA60627",
+  "allTitleIds": [
+   "CUSA60627"
+  ],
+  "name": "Grand Medieval Empires",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/2009/5fc8594419125a0dfeb5bc9438f6eb12c7f959b294ddf657.png",
+  "publisher": "Kanuni games oyun YAZILIM VE Pazarlama Ticaret limited Sirketi",
+  "genres": [
+   "Real Time Strategy"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10022140,
+  "titleId": "CUSA60629",
+  "allTitleIds": [
+   "CUSA60629"
+  ],
+  "name": "Animals Survival",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/2101/a17299805f64816da3d1673df9b5f28f6c1c60450df9597f.png",
+  "publisher": "WENDELL JANIO ANDRADE BEZERRA DESENVOLVIMENTO DE SOFTWARE LTDA",
+  "releaseDate": "2027-02-02T00:00:00Z",
+  "genres": [
+   "Action",
+   "Shoot 'Em Up"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10022088,
+  "titleId": "CUSA60633",
+  "allTitleIds": [
+   "CUSA60633"
+  ],
+  "name": "Seleto in Puzzle Land PS4 & PS5",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/2200/bde6a097fa1986ed589bdcbcc4b3d084cbdb7dc34004b474.png",
+  "publisher": "Or Games",
+  "releaseDate": "2027-12-31T00:00:00Z",
+  "genres": [
+   "Strategy",
+   "Adventure",
+   "Puzzle",
+   "Fantasy",
+   "Platformer",
+   "Maze"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10020242,
+  "titleId": "CUSA60665",
+  "allTitleIds": [
+   "CUSA60665"
+  ],
+  "name": "DFootBall - A Drone Soccer Game",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0417/e8405976d5343be04100c86ad550d134990b34cd7392fe2a.png",
+  "publisher": "PIXELATLANTIC ENTERTAINMENT LTD.",
+  "releaseDate": "2026-12-17T00:00:00Z",
+  "genres": [
+   "Sport",
+   "Simulation",
+   "Flight Combat",
+   "Flight Combat"
+  ],
+  "enriched": true
+ },
+ {
+  "conceptId": 10022220,
+  "titleId": "CUSA60667",
+  "allTitleIds": [
+   "CUSA60667"
+  ],
+  "name": "Tidy Hollow",
+  "region": null,
+  "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/2616/667123486c7091f7e81ec268ed2fa191e3fd567024439f7c.png",
+  "publisher": "WENDELL JANIO ANDRADE BEZERRA DESENVOLVIMENTO DE SOFTWARE LTDA",
+  "genres": [
+   "Puzzle"
   ],
   "enriched": true
  }
